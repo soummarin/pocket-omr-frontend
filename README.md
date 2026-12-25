@@ -1,6 +1,14 @@
-# QuiZor — Pocket OMR Frontend
+# Quizor (Pocket OMR): Web App
 
-Web frontend for **QuiZor** (Pocket OMR), an application for creating, configuring, previewing, printing, and managing QCM / QCS exams with Optical Mark Recognition (OMR) answer grid sheets.
+Web frontend for **Quizor** (Pocket OMR), an application for creating, configuring, previewing, printing, and managing QCM / QCS exams with Optical Mark Recognition (OMR) answer grid sheets.
+
+Teachers use it to write the exam, print the answer sheets and export the grades. The [backend](https://github.com/soummarin/pocket-omr-backend) grades the photographed sheets, and the [mobile app](https://github.com/soummarin/pocket-omr-mobile) captures them.
+
+![Question editor](https://raw.githubusercontent.com/soummarin/pocket-omr-backend/main/_docimg/web/questions.png)
+
+## My role
+
+Co-developed an end-to-end MCQ grading system, contributing across the FastAPI backend, the React and Flutter interfaces, and the computer vision models. For the models, I contributed to training and comparing them.
 
 ## Features
 
@@ -11,7 +19,7 @@ Web frontend for **QuiZor** (Pocket OMR), an application for creating, configuri
   - User profile view with avatar upload/removal and current password verification
 - **Exam Configuration**
   - Configure exam metadata (title, module/subject, university, department/level, date, duration, candidate instructions)
-  - Configure OMR grid settings (number of questions, choices per question, questions per page, checkbox style `Fill` / `Bubbel`, grid layout `Linear` / `Double Column`)
+  - Configure OMR grid settings (number of questions, choices per question, questions per page, checkbox style fill or bubble, grid layout `Linear` / `Double Column`)
   - Manage student rosters manually or import students from `.xlsx`, `.xls`, or `.csv` files
 - **Question Builder**
   - Create, edit, and delete questions and answer choices (`A`–`F`+)
@@ -129,3 +137,8 @@ The frontend currently points to `http://localhost:8000` (configured in `src/api
 | `/dashboard/grid-preview` | OMR grid sheet preview |
 | `/dashboard/correction` | Correction key preview, print, save & PDF download |
 | `/dashboard/exam-list` | Saved exams list, PDF/Excel export, edit & delete |
+
+## Limitations
+
+- The backend address is fixed to `http://localhost:8000` in the source code.
+- There are no automated frontend tests yet.
