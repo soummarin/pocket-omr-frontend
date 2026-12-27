@@ -6,6 +6,12 @@ Teachers use it to write the exam, print the answer sheets and export the grades
 
 ![Question editor](https://raw.githubusercontent.com/soummarin/pocket-omr-backend/main/_docimg/web/questions.png)
 
+## Demo
+
+![Exam list, configuration, questions, answer grid and correction sheet](docs/demo/demo.gif)
+
+Recorded with a sample exam and a simulated API response, so no backend was running.
+
 ## My role
 
 Co-developed an end-to-end MCQ grading system, contributing across the FastAPI backend, the React and Flutter interfaces, and the computer vision models. For the models, I contributed to training and comparing them.
